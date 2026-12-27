@@ -5,7 +5,7 @@ This project analyzes sales data from January to June 2026 using Microsoft Excel
 
 ## Dashboard Preview
 
-![Sales Dashboard](Sales_Dashboard.png)
+![Sales Dashboard](Sales_Dashboard.png.png)
 
 **Note:** This project uses a synthetic dataset created for educational and portfolio purposes. It does not represent real company sales.
 
