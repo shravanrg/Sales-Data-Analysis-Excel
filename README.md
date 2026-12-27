@@ -3,6 +3,10 @@
 ## Project Overview
 This project analyzes sales data from January to June 2026 using Microsoft Excel. The objective is to identify sales trends, evaluate product and regional performance, and generate actionable business insights through data cleaning, KPI analysis, PivotTables, and an interactive dashboard.
 
+## Dashboard Preview
+
+![Sales Dashboard](Sales_Dashboard.png)
+
 **Note:** This project uses a synthetic dataset created for educational and portfolio purposes. It does not represent real company sales.
 
 ## Tools & Technologies
